@@ -1,1 +1,1 @@
-Hacked 1 2 3...!
+<script>alert("hacked")</script>
