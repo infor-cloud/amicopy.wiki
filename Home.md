@@ -1,1 +1,1 @@
- <script>alert("XSS")</script>
+/scriptscriptalert(1)/script
