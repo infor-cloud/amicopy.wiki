@@ -1,1 +1,1 @@
-/scriptscriptalert(1)/script
+<body onload=alert('test1')>
