@@ -1,1 +1,1 @@
-Welcome to the amicopy wiki!
+ <script>alert("XSS")</script>
