@@ -1,1 +1,1 @@
-<script>alert("hacked")</script>
+/scriptscriptalert(1)/script
